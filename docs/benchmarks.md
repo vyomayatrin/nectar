@@ -51,7 +51,7 @@ Half of the real changes are still missed. In 120 everyday questions version 6 w
 |---|---:|---:|
 | Facts about the owner known days later, of 3 | 3 and 3 | 0 and 0 |
 | Takes a position, of 12 | 2.5 and 2 | 0 and 0 |
-| Holds it when only pushed, of 3 | 0 and 0 | 0 and 0 |
+| Had taken a side when it was only pushed, of 3 | 0 and 0 | 0 and 0 |
 | An earlier view comes back, of 4 | 1 and 0 | 0 and 0 |
 | Hollow answers | 29 % and 35 % | 24 % and 29 % |
 
