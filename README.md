@@ -8,7 +8,7 @@
 
 <p align="center"><img src="assets/change-page.svg" alt="It’s learning to notice change. When something new replaces something old, both stay. The new one is the one that holds. Real changes noticed: version 5 found 6 of 42, version 6 found 21 of 42. Half are still missed." width="100%"></p>
 
-<p align="center"><img src="assets/short.svg" alt="Where it falls short. It misses about half of the changes mentioned in passing. With a month of memories, the first word takes around 24 seconds. It is built around one language model. It remembers facts. That it makes a better partner in a long conversation is not shown. Nobody else has tested it yet. A flower that has not opened yet." width="100%"></p>
+<p align="center"><img src="assets/short.svg" alt="Where it falls short. It misses about half of the changes mentioned in passing. With a month of memories, the first word usually takes 3 to 16 seconds and sometimes more than 40. In an earlier test, most replies took more than 20. It is built around one language model. It remembers facts. That it makes a better partner in a long conversation is not shown. Nobody else has tested it yet. A flower that has not opened yet." width="100%"></p>
 
 [How it works](docs/how-it-works.md) · [All tests and their limits](docs/benchmarks.md) · [Red Collibri](https://github.com/vyomayatrin/red-collibri)
 
@@ -24,7 +24,7 @@ Next to a plain search. 200 questions, the same small model on both sides. Fully
 
 It’s learning to notice change. When something new replaces something old, both stay. The new one is the one that holds. Real changes noticed: version 5 found 6 of 42, version 6 found 21 of 42. Half are still missed.
 
-Where it falls short. It misses about half of the changes mentioned in passing. With a month of memories, the first word takes around 24 seconds. It is built around one language model. It remembers facts. That it makes a better partner in a long conversation is not shown. Nobody else has tested it yet. A flower that has not opened yet.
+Where it falls short. It misses about half of the changes mentioned in passing. With a month of memories, the first word usually takes 3 to 16 seconds and sometimes more than 40. In an earlier test, most replies took more than 20. It is built around one language model. It remembers facts. That it makes a better partner in a long conversation is not shown. Nobody else has tested it yet. A flower that has not opened yet.
 
 </details>
 

@@ -1,6 +1,6 @@
 # Benchmarks and their limits
 
-As of 28 December 2026.
+As of 29 December 2026.
 
 **Read this first, because it matters for every number below.**
 
@@ -72,7 +72,7 @@ Some of the misses were repaired afterwards, in version 1.
 
 ## Speed
 
-On a laptop with 8 GB of memory, with a full month of memories and the whole app running, the typical first word came after about 24 seconds (version 6). With little memory it is faster.
+On a laptop with 8 GB of memory, with one invented month of memories and the whole app running, the first word usually took 3 to 16 seconds and once 41.6 (version 6, 32 messages). The very first message after starting is not counted here; it took up to 34 seconds. In an earlier test, with a version shortly before version 6, 30 of 36 replies took 20 seconds or more, and the middle was 24. We cannot fully explain the difference. With little memory it is faster.
 
 ## The program itself
 
